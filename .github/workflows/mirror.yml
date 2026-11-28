@@ -17,4 +17,4 @@ jobs:
       - name: Push mirror to destination repo
         run: |
           cd source-repo
-          git push --mirror https://${{ secrets.MIRROR_TOKEN }}@github.com/Blanq-one/Codementor-Repo_Analyser.git
+          git push --prune https://${{ secrets.MIRROR_TOKEN }}@github.com/Blanq-one/Codementor-Repo_Analyser.git '+refs/heads/*:refs/heads/*' '+refs/tags/*:refs/tags/*'
